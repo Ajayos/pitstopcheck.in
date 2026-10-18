@@ -22380,7 +22380,7 @@ var Em = ({ onBookClick: e }) => {
                 (0, Z.jsxs)(`div`, {
                   className: `space-y-2 text-gray-400`,
                   children: [
-                    (0, Z.jsx)(`p`, { children: `support@@pitstopcheck.in` }),
+                    (0, Z.jsx)(`p`, { children: `support@pitstopcheck.in` }),
                     (0, Z.jsx)(`p`, { children: `+91 62820 95652` }),
                     (0, Z.jsx)(`p`, { children: `+91 77368 84166` }),
                   ],
