@@ -1,38 +1,31 @@
 # PITSTOPCHECK
 
-> Inspect before you invest. Professional new-vehicle Pre-Delivery Inspection (PDI) with clear insights and evidence-based digital reporting across Kerala, India.
+> Inspect before you invest. Independent new-vehicle Pre-Delivery Inspection (PDI) with clear insights and evidence-based digital reporting across Kerala, India.
 
-## Official Details
-- Website: https://pitstopcheck.in
+## Key Pages
+
+- [Home](https://pitstopcheck.in/): Overview of PITSTOPCHECK Pre-Delivery Inspection across Kerala, India.
+- [Inspection Process](https://pitstopcheck.in/process): 8-stage vehicle inspection workflow and interactive 3D Studio Scan.
+- [Services & 150+ Checklist](https://pitstopcheck.in/services): Full checklist across exterior, interior, electrical, engine bay, tyres, OBD diagnostics, and VIN paperwork.
+- [Digital Report](https://pitstopcheck.in/report): How observations, photographs, and supported diagnostic findings are presented.
+- [Reviews & Video Stories](https://pitstopcheck.in/reviews): Real inspection walkarounds, YouTube videos, and Instagram Reels.
+- [About Us](https://pitstopcheck.in/about): Who we are, our motive, mission, vision, core values, and honest inspection scope.
+- [FAQ](https://pitstopcheck.in/faq): Common questions about Pre-Delivery Inspections, dealership access, and report usage.
+- [Book PDI](https://pitstopcheck.in/booking): Request an inspection slot at a dealership or stockyard in Kerala.
+- [Contact](https://pitstopcheck.in/contact): Direct phone, WhatsApp, email, and social channels.
+
+## Official Details & Channels
+
+- [Official Website](https://pitstopcheck.in/)
 - Email: support@pitstopcheck.in
 - Primary Phone / WhatsApp: +91 62820 95652
 - Alternate Phone: +91 77368 84166
 - Service Coverage: Kerala, India
-- Socials: Instagram (`https://www.instagram.com/pitstop.check/`), YouTube (`https://www.youtube.com/@PitstopCheck`), LinkedIn (`https://linkedin.com/company/pitstopcheck`)
+- [Instagram (@pitstop.check)](https://www.instagram.com/pitstop.check/)
+- [YouTube (@PitstopCheck)](https://www.youtube.com/@PitstopCheck)
+- [Facebook Page](https://www.facebook.com/1291964870676503)
 
-## Core Service
-- **Pre-Delivery Inspection (PDI)**: Structured 150+ checkpoint assessment of new vehicles before customers accept dealership delivery (subject to vehicle features, accessibility, dealership permission, and diagnostic compatibility).
+## Core Service & Inspection Scope
 
-## Inspection Modules
-1. Exterior Inspection (paint finish, scratches, dents, panel gaps, glass, bodywork)
-2. Interior & Comfort Inspection (seats, upholstery, dashboard, trim, AC, infotainment, storage)
-3. Electrical & Functional Inspection (lighting, indicators, horn, wipers, power windows, central locking, mirrors, cluster)
-4. Engine Compartment & Mechanical Inspection (non-invasive check of accessible fluids, visible leaks, hoses, battery, accessible underbody)
-5. Tyres & Wheels Inspection (sidewall condition, DOT manufacturing details, rims, spare wheel or mobility kit)
-6. OBD Diagnostic Inspection (where supported: trouble codes and available vehicle information; varies by make/model)
-7. Vehicle Identity & Documentation Checks (VIN, odometer, manufacturing details, supplied paperwork)
-
-## Supporting Solutions
-- PITSTOPCHECK Vehicle Inspection
-- PITSTOPCHECK Digital Inspection Report (observations, photographs, supported diagnostic findings)
-- PITSTOPCHECK Digital Inspection Platform (internal structured checklists and reporting workflow)
-
-## Scope & Integrity Note
-Inspections reflect the observable condition of the vehicle at the time of assessment. They are not a guarantee of future reliability or a substitute for the manufacturer's warranty.
-
-## Key Pages
-- Home: https://pitstopcheck.in/
-- Inspection Process: https://pitstopcheck.in/process
-- Services & Checklist: https://pitstopcheck.in/services
-- Book Inspection: https://pitstopcheck.in/booking
-- Contact: https://pitstopcheck.in/contact
+- **Pre-Delivery Inspection (PDI)**: Structured 150+ checkpoint assessment covering exterior panels and paint, interior comfort and AC, electrical features, accessible non-invasive engine bay and mechanical checks, tyres and wheels, supported OBD-II diagnostic checks, and VIN/documentation verification.
+- **Limitations**: Inspections reflect the observable condition of the vehicle at the time of assessment, subject to vehicle features, accessibility, dealership permission, and diagnostic compatibility. They are not a guarantee of future reliability or a substitute for the manufacturer's warranty.
