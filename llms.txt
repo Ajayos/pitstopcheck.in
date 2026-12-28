@@ -5,14 +5,35 @@
 ## Key Pages
 
 - [Home](https://pitstopcheck.in/): Overview of PITSTOPCHECK Pre-Delivery Inspection across Kerala, India.
-- [Inspection Process](https://pitstopcheck.in/process): 8-stage vehicle inspection workflow and interactive 3D Studio Scan.
-- [Services & 150+ Checklist](https://pitstopcheck.in/services): Full checklist across exterior, interior, electrical, engine bay, tyres, OBD diagnostics, and VIN paperwork.
-- [Digital Report](https://pitstopcheck.in/report): How observations, photographs, and supported diagnostic findings are presented.
-- [Reviews & Video Stories](https://pitstopcheck.in/reviews): Real inspection walkarounds, YouTube videos, and Instagram Reels.
-- [About Us](https://pitstopcheck.in/about): Who we are, our motive, mission, vision, core values, and honest inspection scope.
-- [FAQ](https://pitstopcheck.in/faq): Common questions about Pre-Delivery Inspections, dealership access, and report usage.
-- [Book PDI](https://pitstopcheck.in/booking): Request an inspection slot at a dealership or stockyard in Kerala.
-- [Contact](https://pitstopcheck.in/contact): Direct phone, WhatsApp, email, and social channels.
+- [Car Pre-Delivery Inspection (PDI)](https://pitstopcheck.in/pre-delivery-inspection): Core new-car PDI service before dealership delivery in Kerala.
+- [Vehicle Inspection](https://pitstopcheck.in/vehicle-inspection): Independent non-invasive vehicle condition assessment.
+- [New Car Inspection](https://pitstopcheck.in/new-car-inspection): What we check before accepting a brand-new car.
+- [OBD-II Diagnostics](https://pitstopcheck.in/obd-diagnostics): Read-only diagnostic scanning for supported fault codes.
+- [Why Choose PITSTOPCHECK](https://pitstopcheck.in/why-choose-us): Independent methodology, photo evidence, and honest scope.
+- [Services & 150+ Checklist](https://pitstopcheck.in/services): Full structured checkpoint checklist across all zones.
+- [Inspection Process](https://pitstopcheck.in/process): 8-stage vehicle inspection workflow and 3D Studio Scan.
+- [Digital Report](https://pitstopcheck.in/report): Sample layout of our plain-language digital report.
+- [Service Locations](https://pitstopcheck.in/locations): Dealership and stockyard coverage across Kerala.
+- [Inspection Guides & Blog](https://pitstopcheck.in/guides): Practical PDI and car-buying guides for Kerala buyers.
+- [Reviews & Video Stories](https://pitstopcheck.in/reviews): Real YouTube walkarounds and Instagram Reels.
+- [About Us](https://pitstopcheck.in/about): Who we are, motive, mission, vision, core values, and commitment.
+- [FAQ](https://pitstopcheck.in/faq): 14 answers covering PDI scope, OBD-II, warranty safety, and booking.
+- [Book PDI](https://pitstopcheck.in/booking): Request an inspection slot across Kerala.
+- [Contact](https://pitstopcheck.in/contact): Direct phone, WhatsApp, and email contact details.
+
+## Featured Inspection Guides
+
+- [Complete New Car PDI Checklist](https://pitstopcheck.in/guides/complete-new-car-pdi-checklist)
+- [Things to Check Before Taking Car Delivery](https://pitstopcheck.in/guides/things-to-check-before-taking-car-delivery)
+- [Common Defects Found in New Cars](https://pitstopcheck.in/guides/common-defects-found-in-new-cars)
+- [Why Independent Car Inspection Is Important](https://pitstopcheck.in/guides/why-independent-car-inspection-is-important)
+- [How OBD-II Diagnostics Work](https://pitstopcheck.in/guides/how-obd-ii-diagnostics-work)
+- [How to Identify Vehicle Paint Defects](https://pitstopcheck.in/guides/how-to-identify-vehicle-paint-defects)
+- [Understanding Vehicle Inspection Reports](https://pitstopcheck.in/guides/understanding-vehicle-inspection-reports)
+- [New Car Buying Guide in Kerala](https://pitstopcheck.in/guides/new-car-buying-guide-kerala)
+- [Dealership vs. Independent Inspection](https://pitstopcheck.in/guides/dealership-inspection-vs-independent-inspection)
+- [Mistakes to Avoid When Buying a New Car](https://pitstopcheck.in/guides/mistakes-to-avoid-when-buying-a-new-car)
+- [Electric Vehicle (EV) Inspection Guide](https://pitstopcheck.in/guides/electric-vehicle-inspection-guide)
 
 ## Official Details & Channels
 
@@ -24,8 +45,3 @@
 - [Instagram (@pitstop.check)](https://www.instagram.com/pitstop.check/)
 - [YouTube (@PitstopCheck)](https://www.youtube.com/@PitstopCheck)
 - [Facebook Page](https://www.facebook.com/1291964870676503)
-
-## Core Service & Inspection Scope
-
-- **Pre-Delivery Inspection (PDI)**: Structured 150+ checkpoint assessment covering exterior panels and paint, interior comfort and AC, electrical features, accessible non-invasive engine bay and mechanical checks, tyres and wheels, supported OBD-II diagnostic checks, and VIN/documentation verification.
-- **Limitations**: Inspections reflect the observable condition of the vehicle at the time of assessment, subject to vehicle features, accessibility, dealership permission, and diagnostic compatibility. They are not a guarantee of future reliability or a substitute for the manufacturer's warranty.
