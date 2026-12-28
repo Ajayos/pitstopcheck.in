@@ -1,7 +1,7 @@
 {
   "name": "PITSTOPCHECK",
   "short_name": "PITSTOPCHECK",
-  "description": "Pre-Delivery Inspection across Kerala and Bengaluru, India.",
+  "description": "Pre-Delivery Inspection across Kerala, India.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0a0a0a",
